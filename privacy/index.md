@@ -10,7 +10,7 @@ Each TrueRows product has its own policy. None of our browser extensions, Atlass
 - [Focus Blocker: privacy policy](/privacy/chrome-blocker/)
 - [Custom Cursors: privacy policy](/privacy/chrome-cursors/)
 - [Listing Lens for Etsy Sellers: privacy policy](/privacy/chrome-etsy/)
-- [Points Price for Google Flights: privacy policy](/privacy/chrome-points/)
+- [Points Price: privacy policy](/privacy/chrome-points/)
 - [Full Page Screenshot: privacy policy](/privacy/chrome-screenshot/)
 - [Caption Translator: privacy policy](/privacy/chrome-subtitles/)
 - [Side Panel Tasks: privacy policy](/privacy/chrome-tasks/)

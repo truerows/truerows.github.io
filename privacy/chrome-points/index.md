@@ -1,8 +1,8 @@
 ---
-title: "Points Price for Google Flights: privacy policy"
+title: "Points Price: privacy policy"
 ---
 
-# Points Price for Google Flights: privacy policy
+# Points Price: privacy policy
 
 Last updated 2026-12-02. Publisher: TrueRows (truerows@hobbyhack.net).
 

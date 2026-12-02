@@ -1,0 +1,26 @@
+---
+title: "TrueRows privacy policies"
+---
+
+# Privacy policies
+
+Each TrueRows product has its own policy. None of our browser extensions, Atlassian apps or Google Workspace add-ons send your data to TrueRows.
+
+- [Agent Bridge: privacy policy](/privacy/chrome-agent-bridge/)
+- [Focus Blocker: privacy policy](/privacy/chrome-blocker/)
+- [Custom Cursors: privacy policy](/privacy/chrome-cursors/)
+- [Listing Lens for Etsy Sellers: privacy policy](/privacy/chrome-etsy/)
+- [Points Price for Google Flights: privacy policy](/privacy/chrome-points/)
+- [Full Page Screenshot: privacy policy](/privacy/chrome-screenshot/)
+- [Caption Translator: privacy policy](/privacy/chrome-subtitles/)
+- [Side Panel Tasks: privacy policy](/privacy/chrome-tasks/)
+- [Privacy policy: Live Mermaid Diagrams for Confluence (TrueRows)](/privacy/confluence-mermaid/)
+- [Docs & Slides Translator: privacy policy](/privacy/docs-translator/)
+- [Form Limiter: privacy policy](/privacy/forms-limiter/)
+- [Privacy policy: Issue Checklists for Jira (TrueRows)](/privacy/jira-checklists/)
+- [Privacy policy: Issue Export for Jira (TrueRows)](/privacy/jira-issue-export/)
+- [Privacy policy: Async Planning Poker for Jira (TrueRows)](/privacy/jira-planning-poker/)
+- [Privacy policy: Time in Status for Jira (TrueRows)](/privacy/jira-time-in-status/)
+- [Privacy policy: Worklog Reports for Jira (TrueRows)](/privacy/jira-worklogs/)
+
+Questions: truerows@hobbyhack.net.

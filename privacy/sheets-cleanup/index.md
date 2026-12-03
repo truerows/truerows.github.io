@@ -1,0 +1,19 @@
+---
+title: "Sheet Cleanup: privacy policy"
+---
+
+# Sheet Cleanup: privacy policy
+
+Last updated 2026-12-03. Publisher: TrueRows (truerows@hobbyhack.net).
+
+Sheet Cleanup collects no personal or other user data.
+
+- **What it can access.** Only the Google Sheets spreadsheet it is installed in (Google's `spreadsheets.currentonly` permission). It reads the range you select or the sheet's data so it can find duplicates, clean spaces, change case, split and merge columns, and remove empty rows and columns, and it changes that spreadsheet's cells, row and column layout and cell colours as you ask. If you tick the backup option it adds a copy of the sheet inside the same spreadsheet. It has no access to your other spreadsheets, your Drive, your email or your profile.
+- **The sidebar.** It shows a sidebar inside Google Sheets (`script.container.ui`).
+- **Where your settings live.** Your last-used options are kept inside the spreadsheet, in Google Apps Script's document properties. Removing the add-on or deleting the spreadsheet removes them.
+- **What leaves your spreadsheet.** Nothing. Sheet Cleanup makes no network requests and sends no data to TrueRows or to any other server. There is no TrueRows server.
+- **No tracking.** No analytics, no advertising, no cookies, no accounts.
+- **Sharing and sale.** Nothing is collected, so nothing is shared or sold.
+- **Google API data.** Sheet Cleanup's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
+
+Questions: truerows@hobbyhack.net.

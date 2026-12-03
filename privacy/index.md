@@ -23,6 +23,7 @@ Each TrueRows product has its own policy. None of our browser extensions, Atlass
 - [Privacy policy: Async Planning Poker for Jira (TrueRows)](/privacy/jira-planning-poker/)
 - [Privacy policy: Time in Status for Jira (TrueRows)](/privacy/jira-time-in-status/)
 - [Privacy policy: Worklog Reports for Jira (TrueRows)](/privacy/jira-worklogs/)
+- [Sheet Cleanup: privacy policy](/privacy/sheets-cleanup/)
 - [Gantt Chart from Sheet Rows: privacy policy](/privacy/sheets-gantt/)
 
 Questions: truerows@hobbyhack.net.

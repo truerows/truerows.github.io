@@ -4,7 +4,7 @@ title: "Form Limiter: privacy policy"
 
 # Form Limiter: privacy policy
 
-Last updated 2026-12-02. Publisher: TrueRows (truerows@hobbyhack.net).
+Last updated 2026-12-03. Publisher: TrueRows (truerows@hobbyhack.net).
 
 Form Limiter collects no personal or other user data.
 
@@ -18,3 +18,7 @@ Form Limiter collects no personal or other user data.
 - **Google API data.** Form Limiter's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
 
 Questions: truerows@hobbyhack.net.
+
+## Terms of use
+
+Form Limiter is free and provided as is, without warranty of any kind. You are responsible for the forms you use it on and for checking that its limits and schedule suit them; TrueRows is not liable for responses that were accepted or turned away, or for any other loss from using it. Google's own terms apply to Google Forms and Apps Script. These terms may change; the date above shows the last change. Questions: truerows@hobbyhack.net.

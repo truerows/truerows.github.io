@@ -17,8 +17,4 @@ Gantt Chart from Sheet Rows collects no personal or other user data.
 - **Sharing and sale.** Nothing is collected, so nothing is shared or sold.
 - **Google API data.** Gantt Chart from Sheet Rows' use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
 
-## Terms of use
-
-Gantt Chart from Sheet Rows is free. It is provided as is, without warranty of any kind; check the chart against your data before you rely on it. TrueRows is not liable for any loss arising from its use. You may stop using it at any time by removing it from Google Sheets. Gantt Chart from Sheet Rows is not made by or affiliated with Google. These terms may change; the date above shows the last change.
-
 Questions: truerows@hobbyhack.net.

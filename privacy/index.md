@@ -13,7 +13,7 @@ Each TrueRows product has its own policy. None of our browser extensions, Atlass
 - [Points Price: privacy policy](/privacy/chrome-points/)
 - [Full Page Screenshot: privacy policy](/privacy/chrome-screenshot/)
 - [Caption Translator: privacy policy](/privacy/chrome-subtitles/)
-- [Side Panel Tasks: privacy policy](/privacy/chrome-tasks/)
+- [Side Panel Tasks (Sidebar Tasks on Firefox): privacy policy](/privacy/chrome-tasks/)
 - [Privacy policy: Live Mermaid Diagrams for Confluence (TrueRows)](/privacy/confluence-mermaid/)
 - [Docs & Slides Translator: privacy policy](/privacy/docs-translator/)
 - [Form Limiter: privacy policy](/privacy/forms-limiter/)

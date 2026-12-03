@@ -4,7 +4,7 @@ title: "Docs & Slides Translator: privacy policy"
 
 # Docs & Slides Translator: privacy policy
 
-Last updated 2026-12-02. Publisher: TrueRows (truerows@hobbyhack.net).
+Last updated 2026-12-03. Publisher: TrueRows (truerows@hobbyhack.net).
 
 Docs & Slides Translator collects no personal or other user data.
 
@@ -16,5 +16,9 @@ Docs & Slides Translator collects no personal or other user data.
 - **No tracking.** No analytics, no advertising, no cookies, no accounts.
 - **Sharing and sale.** Nothing is collected, so nothing is shared or sold.
 - **Google API data.** Docs & Slides Translator's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
+
+## Terms of use
+
+Docs & Slides Translator is free and is provided as it is, without warranty. Translations come from Google's machine translation and can be wrong: check anything that matters before you rely on it. Translating in place changes your file; use Google's version history, or the "add a translated copy" option in Slides, to keep the original. Google's own limits on daily translations apply. TrueRows is not liable for any loss from using it. These terms may change; the date above shows the last change.
 
 Questions: truerows@hobbyhack.net.

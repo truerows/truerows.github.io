@@ -39,7 +39,7 @@ Votes are hidden on the server, not only on the page: before the reveal nobody, 
 
 ## Permissions and privacy
 
-The app runs on Atlassian Forge and makes every Jira call as the person using it, so Jira's own permissions decide who can see an issue and who can change its estimate. Games and votes (account ids, cards, notes of up to 300 characters) are kept in Forge storage on Atlassian and deleted with the game. Nothing is sent outside Atlassian. Full details: [privacy policy](../../privacy/jira-planning-poker/).
+The app runs on Atlassian Forge and makes every Jira call as the person using it, so Jira's own permissions decide who can see an issue and who can change its estimate. Games and votes (account ids, cards, notes of up to 300 characters) are kept in Forge storage on Atlassian and deleted with the game. Once a week the app reports the account ids it stores to Atlassian, as Atlassian requires, and deletes the votes and account ids of anyone whose account Atlassian reports as closed. Nothing is sent outside Atlassian. Full details: [privacy policy](../../privacy/jira-planning-poker/).
 
 ## Support
 

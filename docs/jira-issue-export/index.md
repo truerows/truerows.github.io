@@ -13,7 +13,7 @@ Export the issues of any JQL query or saved filter to a real Excel workbook, a C
 
 ## The query
 
-Paste any JQL, for example from Jira's search. For a saved filter, use `filter = 10001` with the filter's id. Ctrl+Enter previews. The page shows an approximate count of matching issues. **Preview** shows the first 20 rows as they will be exported. If Jira rejects the query, its message is shown. Note that Jira answers a query with a misspelled field name with no issues rather than an error, so an empty preview usually means a typo.
+Paste any JQL, for example from Jira's search. For a saved filter, use `filter = 10001` with the filter's id. Right under the query the page shows an approximate count of matching issues, and below the form a preview of the first 20 rows as they will be exported. The preview follows the query and the columns as you change them; Ctrl+Enter or **Refresh preview** updates it at once. If Jira rejects the query, its message is shown. Note that Jira answers a query with a misspelled field name with no issues rather than an error, so an empty preview usually means a typo.
 
 ## Columns
 

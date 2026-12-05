@@ -1,0 +1,19 @@
+# TrueRows
+
+> Small, careful data tools: Apify Actors and browser extensions.
+
+## Products
+
+- [2GIS Places Scraper](https://truerows.github.io/products/2gis-places/): Scrape 2GIS (2gis.ru) places in Russian cities by category or keyword.
+- [Amazon Best Sellers Scraper](https://truerows.github.io/products/amazon-bestsellers/): Scrape Amazon.com Best Sellers by category.
+- [Caption Translator: Live Subtitles for Any Video](https://truerows.github.io/products/chrome-subtitles/): Translate the captions of web videos into your language as they play, on-device, and have them read aloud. Free, no account.
+- [Instahyre India Jobs Scraper](https://truerows.github.io/products/instahyre-jobs/): Scrape Instahyre (instahyre.com) tech jobs in India by keyword and city.
+- [Internshala India Jobs Scraper](https://truerows.github.io/products/internshala-jobs/): Scrape Internshala India jobs by keyword and city.
+- [jobs.ch Swiss Jobs Scraper](https://truerows.github.io/products/jobs-ch/): Scrape jobs.ch job listings in Switzerland by keyword and place.
+- [No Fluff Jobs Scraper: Poland IT Jobs with Salaries](https://truerows.github.io/products/nofluffjobs-jobs/): Scrape No Fluff Jobs (nofluffjobs.com) IT jobs in Poland by keyword and city.
+- [Yandex Maps Places Scraper](https://truerows.github.io/products/yandex-maps/): Scrape Yandex Maps places by city and category or keyword.
+
+## Other
+
+- [Custom builds](https://truerows.github.io/custom-builds/)
+- [Privacy policies](https://truerows.github.io/privacy/)

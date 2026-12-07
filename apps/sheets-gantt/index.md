@@ -1,10 +1,11 @@
 ---
 title: "Gantt Chart from Sheet Rows"
+layout: app
 ---
 
 # Gantt Chart from Sheet Rows
 
-A free Google Sheets™ add-on by TrueRows that turns a list of tasks in your spreadsheet into a Gantt chart. No sign-in, no account and no payment: everything on this page is public.
+Gantt Chart from Sheet Rows is a free Google Sheets™ add-on by TrueRows. Its purpose is simple: it turns a list of project tasks in your spreadsheet into a Gantt chart, so you can see a project's schedule, dependencies and progress at a glance.
 
 ## What it is for
 
@@ -34,7 +35,7 @@ The add-on asks Google for two permissions and nothing else:
 - **See, edit, create and delete only the spreadsheet it is used in** (`spreadsheets.currentonly`): to read your task rows and to write the one Gantt tab it makes. It cannot open your other spreadsheets, your Drive, your email or your profile.
 - **Display and run third-party web content in prompts and sidebars inside Google applications** (`script.container.ui`): to show its own settings sidebar and chart window inside Google Sheets.
 
-It makes no network requests. No data from your spreadsheet is sent to TrueRows or to anyone else, and there is no TrueRows server. It does not use AI, does not generate images of people, and does not use Google user data for any purpose other than drawing your chart.
+It makes no network requests. No data from your spreadsheet is sent to TrueRows or to anyone else, and there is no TrueRows server. Your spreadsheet data is used only to draw your project's Gantt chart.
 
 ## Privacy, terms and contact
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://truerows.github.io/sitemap.xml
+Sitemap: https://truerows.hobbyhack.net/sitemap.xml

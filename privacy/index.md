@@ -16,14 +16,14 @@ Each TrueRows product has its own policy. None of our browser extensions, Atlass
 - [Side Panel Tasks (Sidebar Tasks on Firefox): privacy policy](/privacy/chrome-tasks/)
 - [Privacy policy: Live Mermaid Diagrams for Confluence (TrueRows)](/privacy/confluence-mermaid/)
 - [Code Blocks, Syntax Highlight & Table of Contents: privacy policy](/privacy/docs-codeblocks/)
-- [Docs & Slides Translator: privacy policy](/privacy/docs-translator/)
-- [Form Limiter: privacy policy](/privacy/forms-limiter/)
+- [Docs & Slides Translator: Keeps Formatting: privacy policy](/privacy/docs-translator/)
+- [Form Limiter: Response & Choice Limits: privacy policy](/privacy/forms-limiter/)
 - [Privacy policy: Issue Checklists for Jira (TrueRows)](/privacy/jira-checklists/)
 - [Privacy policy: Issue Export for Jira (TrueRows)](/privacy/jira-issue-export/)
 - [Privacy policy: Async Planning Poker for Jira (TrueRows)](/privacy/jira-planning-poker/)
 - [Privacy policy: Time in Status for Jira (TrueRows)](/privacy/jira-time-in-status/)
 - [Privacy policy: Worklog Reports for Jira (TrueRows)](/privacy/jira-worklogs/)
-- [Sheet Cleanup: privacy policy](/privacy/sheets-cleanup/)
+- [Sheet Cleanup: Duplicates, Trim, Split & Merge: privacy policy](/privacy/sheets-cleanup/)
 - [Gantt Chart from Sheet Rows: privacy policy](/privacy/sheets-gantt/)
 
 Questions: truerows@hobbyhack.net.

@@ -28,7 +28,7 @@ The add-on stores only your last-used options (for each cleanup: its ticked choi
 
 ## Retention and deletion
 
-The options stay in your account until the add-on overwrites them or you remove the add-on (Extensions › Add-ons › Manage add-ons). Deleting a spreadsheet does not remove them. A backup copy, if you made one, stays in your spreadsheet until you delete that sheet. TrueRows holds no copy and cannot see them, so there is nothing for us to delete; if you have a question, email truerows@hobbyhack.net.
+The options stay in your account's user properties for the add-on, replaced each time you run a cleanup with new choices. Removing the add-on (Extensions › Add-ons › Manage add-ons) stops it running (it has no background triggers); we have not confirmed that removing it deletes these stored options, which hold no cell contents. Deleting a spreadsheet does not remove them. A backup copy, if you made one, stays in your spreadsheet until you delete that sheet. TrueRows holds no copy and cannot see them, so there is nothing for us to delete; if you have a question, email truerows@hobbyhack.net.
 
 ## Tracking
 

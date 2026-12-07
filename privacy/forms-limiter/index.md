@@ -29,7 +29,7 @@ The add-on stores only its own settings, inside your form, in Google Apps Script
 
 ## Retention and deletion
 
-The settings stay in your form until you remove them. To delete them: turn off Rules on in the sidebar and press Save (this removes both triggers and restores the choices), or use Start over (this restores every choice), or remove the add-on (Extensions › Add-ons › Manage add-ons), or delete the form. TrueRows holds no copy, so there is nothing for us to delete; if you have a question, email truerows@hobbyhack.net.
+The settings (your limits, dates and messages, and the saved text of the choices on questions in your rules) stay in the form's document properties until the form is deleted; deleting the form deletes them. Turning off Rules on in the sidebar and pressing Save puts every removed choice back, reopens the form if the add-on closed it, and removes both triggers, but it keeps the settings so you can turn the rules on again. Start over puts every choice back and restarts the count; it keeps the settings too. Taking a question out of your rules deletes the choice text saved for that question. Removing the add-on (Extensions › Add-ons › Manage add-ons) takes it off your menu; we have not confirmed that it deletes the stored settings or the triggers, so turn off Rules on and press Save first. TrueRows holds no copy, so there is nothing for us to delete; if you have a question, email truerows@hobbyhack.net.
 
 ## Tracking
 

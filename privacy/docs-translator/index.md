@@ -29,7 +29,7 @@ The add-on stores only its own settings. Your choices (target and source languag
 
 ## Retention and deletion
 
-The progress record is removed when the translation finishes or is cancelled. Your language and option choices stay in your account until the add-on overwrites them or you remove the add-on (Extensions › Add-ons › Manage add-ons). The translation itself is part of your file; to undo it use File › Version history. TrueRows holds no copy, so there is nothing for us to delete; if you have a question, email truerows@hobbyhack.net.
+The progress record is removed when the translation finishes or is cancelled. Your language and option choices stay in your account's user properties for the add-on, replaced each time you change them. Removing the add-on (Extensions › Add-ons › Manage add-ons) stops it running (it has no background triggers); we have not confirmed that removing it deletes these stored choices, which hold no text from your files. The translation itself is part of your file; to undo it use File › Version history. TrueRows holds no copy, so there is nothing for us to delete; if you have a question, email truerows@hobbyhack.net.
 
 ## Tracking
 

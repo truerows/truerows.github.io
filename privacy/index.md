@@ -6,6 +6,7 @@ title: "TrueRows privacy policies"
 
 Each TrueRows product has its own policy. None of our browser extensions, Atlassian apps or Google Workspace add-ons send your data to TrueRows.
 
+- [Swivelhome for Android: privacy policy](/privacy/android-swivelhome/)
 - [Agent Bridge: privacy policy](/privacy/chrome-agent-bridge/)
 - [Focus Blocker: privacy policy](/privacy/chrome-blocker/)
 - [Custom Cursors: privacy policy](/privacy/chrome-cursors/)

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Bridge: Connect a Coding Agent to Your Browser</title>
+<meta name="description" content="Connect the coding agent on your computer to the Chrome tabs you choose: it reads, clicks, types and screenshots. Local only.">
+<link rel="canonical" href="https://truerows.github.io/products/chrome-agent-bridge/">
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#222}a{color:#0b5cad}h1{font-size:1.8rem}h2{font-size:1.2rem;margin-top:1.6rem}.card{border:1px solid #ddd;border-radius:6px;padding:.7rem 1rem;margin:.8rem 0}.card h3{margin:0 0 .3rem;font-size:1.05rem}a.store{display:inline-block;background:#0b5cad;color:#fff;padding:.5rem 1rem;border-radius:5px;text-decoration:none;margin:.6rem 0}footer{margin-top:2.5rem;font-size:.9rem;color:#555}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Agent Bridge: Connect a Coding Agent to Your Browser",
+ "description": "Connect the coding agent on your computer to the Chrome tabs you choose: it reads, clicks, types and screenshots. Local only.",
+ "url": "https://truerows.github.io/products/chrome-agent-bridge/",
+ "applicationCategory": "BrowserApplication",
+ "operatingSystem": "Web",
+ "publisher": {
+  "@type": "Organization",
+  "name": "TrueRows",
+  "url": "https://truerows.github.io/"
+ },
+ "offers": {
+  "@type": "Offer",
+  "url": "https://chromewebstore.google.com/detail/behnafoleafdhgjidnhenjejlpglfeil",
+  "availability": "https://schema.org/InStock",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+</head><body>
+<p><a href="/">TrueRows</a></p>
+<h1>Agent Bridge: Connect a Coding Agent to Your Browser</h1>
+<p>Connect the coding agent on your computer to the Chrome tabs you choose: it reads, clicks, types and screenshots. Local only.</p>
+<p><strong>Price:</strong> Free</p>
+<p><a class="store" href="https://chromewebstore.google.com/detail/behnafoleafdhgjidnhenjejlpglfeil">View on the Chrome Web Store</a></p>
+<p>Let the coding agent you run on your computer use the Chrome tabs you choose. Works with any agent that speaks MCP, such as Claude Code, Codex or OpenCode. It can read the page, click, type, fill forms, take screenshots and read the console and network requests, in your real browser, with your real sessions, while you watch.</p>
+<h2>What it is for</h2>
+<ul><li>Testing the app you are building: &quot;open localhost:3000, sign up, and tell me what breaks.&quot;</li><li>Debugging: the agent reads console errors and failed requests itself instead of you pasting them.</li><li>Checking a change looks right: the agent takes a screenshot after its edit.</li><li>Doing a chore in a page you are already signed in to, step by step, where you can see it.</li></ul>
+<h2>How it works</h2>
+<p>1. Download the connector from the extension&#x27;s setup page: one small file, no dependencies, needs Node.js 18+.</p>
+<p>2. Pair it once: run node ~/.agent-bridge/agent-bridge.mjs --pair and paste the code it prints into the popup.</p>
+<p>3. Add it to your agent with the one-line command the setup page gives for your agent.</p>
+<p>4. Click the Agent Bridge button on a tab and turn on &quot;Share this tab&quot;.</p>
+<p>Your agent gets these tools: list shared tabs, open a tab (if you allow it), go to a URL / back / forward / reload, read the page as an outline with numbered elements, click, double-click, type, choose from a list, press keys and shortcuts, scroll, wait for text, screenshot (visible part or whole page), console messages and errors, network requests.</p>
+<p>It handles forms, custom buttons and checkboxes, editable text areas, shadow DOM, same-site frames, pop-up confirm dialogs (reported to the agent), elements hidden behind banners (the agent is told what covers them), single-page apps and right-to-left pages.</p>
+<h2>You stay in control</h2>
+<ul><li>Only tabs you share. The agent cannot see or touch any other tab.</li><li>Only your connector. The extension and the connector prove to each other that they hold your pairing code before anything runs, and everything after that is encrypted with a key only the two of them hold, so programs that do not have your pairing code cannot use your browser or read what it sends.</li><li>Web pages only. Agents can go to http and https addresses, never files on your computer.</li><li>Chrome shows its &quot;started debugging this browser&quot; bar while a tab is shared. Press Cancel there, or Stop in the popup, to end it at once.</li><li>The agent cannot run its own JavaScript in your pages; it can only use the fixed actions above.</li><li>Opening new tabs is off until you turn it on in the popup (they are shared automatically, and the agent can close them).</li><li>Several agents at once: each runs its own connector, and the popup shows which are connected.</li></ul>
+<h2>Privacy</h2>
+<ul><li>Local only: the extension talks to the connector on your own computer (127.0.0.1) and nothing else.</li><li>No account, no sign-up, no analytics. Nothing is sent to us.</li><li>What your agent does with what it reads depends on your agent and its settings.</li></ul>
+<p>Agent Bridge is made by TrueRows. It is not affiliated with or endorsed by the makers of the agents it works with.</p>
+<h2>Limits</h2>
+<ul><li>Chrome does not let extensions use its own pages (chrome://, the Web Store).</li><li>A tab that DevTools is already debugging cannot be shared at the same time.</li><li>Screenshots of a tab in a minimised window may fail; bring it to the front.</li></ul>
+<p><a href="/privacy/chrome-agent-bridge/">Privacy policy</a></p>
+<footer>Contact: <a href="mailto:truerows@hobbyhack.net">truerows@hobbyhack.net</a> &middot; <a href="/privacy/">Privacy policies</a></footer>
+</body></html>

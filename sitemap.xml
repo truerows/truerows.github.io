@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://truerows.hobbyhack.net/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/custom-builds/</loc></url>
+<url><loc>https://truerows.hobbyhack.net/security/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/2gis-places/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/aldi-australia/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/amazon-bestsellers/</loc></url>
@@ -10,19 +11,24 @@
 <url><loc>https://truerows.hobbyhack.net/products/chrome-agent-bridge/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/chrome-subtitles/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/chrome-web-store-listings/</loc></url>
+<url><loc>https://truerows.hobbyhack.net/products/cnpj-brazil/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/firefox-blocker/</loc></url>
+<url><loc>https://truerows.hobbyhack.net/products/firefox-cursors/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/firefox-screenshot/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/google-autocomplete/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/instahyre-jobs/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/internshala-jobs/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/jobs-ch/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/nofluffjobs-jobs/</loc></url>
+<url><loc>https://truerows.hobbyhack.net/products/shine-jobs/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/vscode-data-viewer/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/vscode-device-preview/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/vscode-local-chat/</loc></url>
+<url><loc>https://truerows.hobbyhack.net/products/wayback-snapshots/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/yahoo-finance/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/products/yandex-maps/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/privacy/</loc></url>
+<url><loc>https://truerows.hobbyhack.net/privacy/android-swivelhome/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/privacy/chrome-agent-bridge/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/privacy/chrome-blocker/</loc></url>
 <url><loc>https://truerows.hobbyhack.net/privacy/chrome-cursors/</loc></url>

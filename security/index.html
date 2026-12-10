@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security at TrueRows</title>
+<meta name="description" content="How TrueRows apps are built, checked and how to report a vulnerability">
+<link rel="canonical" href="https://truerows.hobbyhack.net/security/">
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#222}a{color:#0b5cad}h1{font-size:1.8rem}h2{font-size:1.2rem;margin-top:1.6rem}.card{border:1px solid #ddd;border-radius:6px;padding:.7rem 1rem;margin:.8rem 0}.card h3{margin:0 0 .3rem;font-size:1.05rem}a.store{display:inline-block;background:#0b5cad;color:#fff;padding:.5rem 1rem;border-radius:5px;text-decoration:none;margin:.6rem 0}footer{margin-top:2.5rem;font-size:.9rem;color:#555}</style>
+<script data-goatcounter="https://truerows.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head><body>
+<p><a href="/">TrueRows</a></p>
+<h1>Security at TrueRows</h1>
+<h2>How our Atlassian apps are built</h2>
+<ul><li>Every app runs entirely on Atlassian Forge. We run no servers.</li><li>No customer data leaves Atlassian. The apps have no permission to call any outside host.</li><li>Where an app stores anything, it is stored in Atlassian&#x27;s hosted Forge storage or on the Jira issue itself, in the region the customer&#x27;s site is pinned to.</li><li>Each app asks for the smallest set of permissions it needs, and each permission is explained on its listing.</li><li>The apps never ask for passwords, API tokens or other credentials.</li><li>We do not log customer content, names or account details.</li></ul>
+<h2>How we check every release</h2>
+<ul><li>An automated check fails the build if the app can send data outside Atlassian, asks for a permission that is not justified, or has a dependency with a known high or critical vulnerability.</li><li>Every release gets a separate automated review, by a reviewer that did not build it, against a written checklist that includes permissions and data handling, before it can ship.</li><li>Dependencies are scanned with software composition analysis on every build.</li></ul>
+<h2>Reporting a vulnerability</h2>
+<p>Email <code>truerows@hobbyhack.net</code>. We acknowledge within 3 business days. We fix within Atlassian&#x27;s timelines for Marketplace cloud apps, counted from the day of the report: critical within 10 days, high within 4 weeks, medium within 12 weeks, low within 25 weeks.</p>
+<h2>If something goes wrong</h2>
+<p>We keep a written incident response plan. If customer data is or may be affected, we notify Atlassian within 24 hours of confirming it and tell affected customers without undue delay: what happened, what data, what we did, and what they should do.</p>
+<h2>Accounts, devices and keys</h2>
+<ul><li>Two-factor sign-in is on for every account that can change our code or listings: the code host, each store&#x27;s developer account, and Atlassian.</li><li>Passwords are unique, generated and kept in a password manager.</li><li>Development machines install operating system security updates automatically.</li><li>The only secrets are our own developer tokens. They are kept out of the code repository and rotated every 90 days, and at once if one may have been exposed.</li></ul>
+<h2>Reviews and tests</h2>
+<ul><li>Backups are made daily, off-site, and are encrypted.</li><li>Each release is assessed against Atlassian&#x27;s Marketplace security requirements before it ships, and a software bill of materials is generated for it.</li></ul>
+<h2>Contact</h2>
+<p><code>truerows@hobbyhack.net</code></p>
+<footer>Contact: <a href="mailto:truerows@hobbyhack.net">truerows@hobbyhack.net</a> &middot; <a href="/privacy/">Privacy policies</a> &middot; <a href="/security/">Security</a></footer>
+</body></html>

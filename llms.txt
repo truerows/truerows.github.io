@@ -12,16 +12,20 @@
 - [Agent Bridge: Connect a Coding Agent to Your Browser](https://truerows.hobbyhack.net/products/chrome-agent-bridge/): Connect the coding agent on your computer to the Chrome tabs you choose: it reads, clicks, types and screenshots. Local only.
 - [Caption Translator: Live Subtitles for Any Video](https://truerows.hobbyhack.net/products/chrome-subtitles/): Translate the captions of web videos into your language as they play, on-device, and have them read aloud. Free, no account.
 - [Chrome Web Store Scraper](https://truerows.hobbyhack.net/products/chrome-web-store-listings/): Scrape Chrome Web Store extensions and themes by category or id.
+- [Brazil CNPJ Lookup: Company Data from Receita Federal](https://truerows.hobbyhack.net/products/cnpj-brazil/): Look up Brazilian companies by CNPJ in bulk, or find them by CNAE activity, state and city.
 - [Focus Blocker: Sites, Adult Content, Password](https://truerows.hobbyhack.net/products/firefox-blocker/): Block distracting sites on a schedule, block adult sites, force safe search, and lock it all with a password. Built on Firefox's own blocking rules, so it never sees the pages you visit. Free, no account.
+- [Custom Cursors: 43 Free Cursor Packs](https://truerows.hobbyhack.net/products/firefox-cursors/): Swap the mouse cursor on every site for one of 43 free packs or your own image. Any size, off per site, keeps the text cursor in text boxes. Free, no account, no ads.
 - [Full Page Screenshot: Capture, Mark Up, PDF](https://truerows.hobbyhack.net/products/firefox-screenshot/): Capture a whole web page in one click, crop and mark it up, and save it as PNG or PDF. Reads a page only when you click (activeTab). Free, no account, nothing leaves your computer.
 - [Google Autocomplete Scraper: Keyword Suggestions](https://truerows.hobbyhack.net/products/google-autocomplete/): Get Google autocomplete keyword suggestions for your seed keywords, in any language and country.
 - [Instahyre India Jobs Scraper](https://truerows.hobbyhack.net/products/instahyre-jobs/): Scrape Instahyre (instahyre.com) tech jobs in India by keyword and city.
 - [Internshala India Jobs Scraper](https://truerows.hobbyhack.net/products/internshala-jobs/): Scrape Internshala India jobs by keyword and city.
 - [jobs.ch Swiss Jobs Scraper](https://truerows.hobbyhack.net/products/jobs-ch/): Scrape jobs.ch job listings in Switzerland by keyword and place.
 - [No Fluff Jobs Scraper: Poland IT Jobs with Salaries](https://truerows.hobbyhack.net/products/nofluffjobs-jobs/): Scrape No Fluff Jobs (nofluffjobs.com) IT jobs in Poland by keyword and city.
+- [Shine.com India Jobs Scraper](https://truerows.hobbyhack.net/products/shine-jobs/): Scrape Shine.com jobs in India by keyword and city.
 - [TrueRows Table Viewer](https://truerows.hobbyhack.net/products/vscode-data-viewer/): Open CSV, TSV, XLSX and Parquet files as a sortable, filterable table. Local only: nothing leaves your machine.
 - [TrueRows Device Preview](https://truerows.hobbyhack.net/products/vscode-device-preview/): Preview a local page, a dev server or any URL in phone and tablet frames beside your code. 30+ devices, rotate, compare side by side, reload on save. Free. Nothing leaves your machine.
 - [TrueRows Local Chat](https://truerows.hobbyhack.net/products/vscode-local-chat/): Chat with and edit code using a model running on your own machine (Ollama, LM Studio, llama.cpp). Free, no account, nothing leaves your computer.
+- [Wayback Machine Scraper: Snapshot History of Any URL](https://truerows.hobbyhack.net/products/wayback-snapshots/): Get the Wayback Machine snapshot list for any URL or domain.
 - [Yahoo Finance Scraper](https://truerows.hobbyhack.net/products/yahoo-finance/): Scrape Yahoo Finance by ticker or market list.
 - [Yandex Maps Places Scraper](https://truerows.hobbyhack.net/products/yandex-maps/): Scrape Yandex Maps places by city and category or keyword.
 
@@ -29,3 +33,4 @@
 
 - [Custom builds](https://truerows.hobbyhack.net/custom-builds/)
 - [Privacy policies](https://truerows.hobbyhack.net/privacy/)
+- [Security](https://truerows.hobbyhack.net/security/)

@@ -4,7 +4,7 @@ title: "Gantt Chart from Sheet Rows: privacy policy"
 
 # Gantt Chart from Sheet Rows: privacy policy
 
-Last updated 2026-12-07. Publisher: TrueRows (truerows@hobbyhack.net). App home page: https://truerows.hobbyhack.net/apps/sheets-gantt/
+Last updated 2026-12-10. Publisher: TrueRows (truerows@hobbyhack.net). App home page: https://truerows.hobbyhack.net/apps/sheets-gantt/
 
 Gantt Chart from Sheet Rows is a Google Sheets add-on that draws a Gantt chart from task rows in the spreadsheet you are using. This policy says exactly what Google user data it accesses, how it uses that data, and what happens to it. In short: it reads and writes only the open spreadsheet, it collects no personal data, and nothing leaves your spreadsheet.
 
@@ -27,6 +27,15 @@ None. The add-on makes no network requests and sends no data to TrueRows or to a
 ## Storage and protection
 
 The add-on stores only its own settings (the columns and options you last chose, and the id of the Gantt tab it made), inside your spreadsheet, in Google Apps Script's document properties. They stay under your Google account's protection and the spreadsheet's sharing settings. Nothing is stored anywhere else.
+
+How your data is protected:
+
+- **No copy outside Google.** The add-on runs only inside Google Apps Script, on Google's own servers, under your Google account. It has no server of its own, makes no network requests to anyone else, and keeps no database, so your data is never held anywhere TrueRows or anyone else could read it.
+- **Encryption.** Your spreadsheet data and the settings above stay in Google's infrastructure, which encrypts them in transit (HTTPS/TLS) and at rest.
+- **Least access.** The add-on asks only for the permissions listed above, and the narrowest one Google offers for the job. It can open only the spreadsheet you are using it in (`spreadsheets.currentonly`), never your other files. It never sees your password, and it holds no sign-in token: Google handles authorization.
+- **Access control.** Who can see the data is decided by your Google account and the spreadsheet's own sharing settings, which the add-on never changes. No person at TrueRows has access to your spreadsheet or your account.
+- **Revoking access.** You can withdraw the add-on's access at any time at https://myaccount.google.com/permissions, or by removing it from Google Sheets.
+- **Security issues.** If you think something is wrong, email truerows@hobbyhack.net; we answer security reports first.
 
 ## Retention and deletion
 

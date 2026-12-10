@@ -4,7 +4,7 @@ title: "Docs & Slides Translator: Keeps Formatting: privacy policy"
 
 # Docs & Slides Translator: Keeps Formatting: privacy policy
 
-Last updated 2026-12-07. Publisher: TrueRows (truerows@hobbyhack.net). App home page: https://truerows.hobbyhack.net/apps/docs-translator/
+Last updated 2026-12-10. Publisher: TrueRows (truerows@hobbyhack.net). App home page: https://truerows.hobbyhack.net/apps/docs-translator/
 
 Docs & Slides Translator: Keeps Formatting is a Google Docs and Google Slides add-on that translates the open document or presentation in place. This policy says exactly what Google user data it accesses, how it uses that data, and what happens to it. In short: it reads and writes only the open file, it collects no personal data, and the text is translated by Google's own translation service and goes nowhere else.
 
@@ -26,6 +26,15 @@ None. The add-on sends no data to TrueRows or to any server other than Google's 
 ## Storage and protection
 
 The add-on stores only its own settings. Your choices (target and source language, options and your don't-translate list) are kept in Google Apps Script's user properties, in your own Google account, and apply in every file you use it in. While a translation is running, how far it has got (which slides or passages, counts and the options used for that run) is kept in the file's document properties. The translated text itself is kept only in your file. Nothing is stored anywhere else.
+
+How your data is protected:
+
+- **No copy outside Google.** The add-on runs only inside Google Apps Script, on Google's own servers, under your Google account. It has no server of its own, sends text only to Google's own translation service inside Apps Script, and keeps no database, so your data is never held anywhere TrueRows or anyone else could read it.
+- **Encryption.** Your document text and the settings above stay in Google's infrastructure, which encrypts them in transit (HTTPS/TLS) and at rest.
+- **Least access.** The add-on asks only for the permissions listed above, and the narrowest one Google offers for the job. It can open only the file you are using it in, never your other files. It never sees your password, and it holds no sign-in token: Google handles authorization.
+- **Access control.** Who can see the data is decided by your Google account and the file's own sharing settings, which the add-on never changes. No person at TrueRows has access to your file or your account.
+- **Revoking access.** You can withdraw the add-on's access at any time at https://myaccount.google.com/permissions, or by removing it from Google Docs and Slides.
+- **Security issues.** If you think something is wrong, email truerows@hobbyhack.net; we answer security reports first.
 
 ## Retention and deletion
 

@@ -4,7 +4,7 @@ title: "Form Limiter: Response & Choice Limits: privacy policy"
 
 # Form Limiter: Response & Choice Limits: privacy policy
 
-Last updated 2026-12-07. Publisher: TrueRows (truerows@hobbyhack.net). App home page: https://truerows.hobbyhack.net/apps/forms-limiter/
+Last updated 2026-12-10. Publisher: TrueRows (truerows@hobbyhack.net). App home page: https://truerows.hobbyhack.net/apps/forms-limiter/
 
 Form Limiter: Response & Choice Limits is a Google Forms add-on that closes a form at a response limit or a date and removes choices once they are full. This policy says exactly what Google user data it accesses, how it uses that data, and what happens to it. In short: it reads and changes only the open form, it collects no personal data, and nothing leaves Google.
 
@@ -26,6 +26,15 @@ None. The add-on makes no network requests and sends no data to TrueRows or to a
 ## Storage and protection
 
 The add-on stores only its own settings, inside your form, in Google Apps Script's document properties: your limits, dates and messages, the original text and options of any choice it has removed (so it can put it back), and its last run time. They stay under your Google account's protection and the form's sharing settings. Nothing is stored anywhere else.
+
+How your data is protected:
+
+- **No copy outside Google.** The add-on runs only inside Google Apps Script, on Google's own servers, under your Google account. It has no server of its own, makes no network requests to anyone else, and keeps no database, so your data is never held anywhere TrueRows or anyone else could read it.
+- **Encryption.** Your form data and the settings above stay in Google's infrastructure, which encrypts them in transit (HTTPS/TLS) and at rest.
+- **Least access.** The add-on asks only for the permissions listed above, and the narrowest one Google offers for the job. It can reach only the form you installed it in, never your other files. It never sees your password, and it holds no sign-in token: Google handles authorization.
+- **Access control.** Who can see the data is decided by your Google account and the form's own sharing settings, which the add-on never changes. No person at TrueRows has access to your form or your account.
+- **Revoking access.** You can withdraw the add-on's access at any time at https://myaccount.google.com/permissions, or by removing it from Google Forms.
+- **Security issues.** If you think something is wrong, email truerows@hobbyhack.net; we answer security reports first.
 
 ## Retention and deletion
 
